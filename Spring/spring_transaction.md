@@ -1,5 +1,14 @@
 # Spring事务管理
 
+## Spring事务 [blog](http://www.hollischuang.com/archives/1678)
+
+> 从事务管理的角度区分，事务分为本地事务、全局事务
+
+```
+全局事务：资源管理器管理和协调的事务，可以跨越多个数据库和进程。资源管理器一般使用 XA 二阶段提交协议与“企业信息系统”(EIS) 或数据库进行交互。 
+本地事务：在单个 EIS 或数据库的本地并且限制在单个进程内的事务。本地事务不涉及多个数据来源。 
+```
+
 ## DataSourceTransactionManager 数据源事务管理
 
 - 提供单个的javax.sql.DataSource事务管理，用于Spring JDBC抽象框架，Ibatis或者MyBatis框架的事务管理

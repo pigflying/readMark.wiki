@@ -117,6 +117,8 @@ number ++
 > Java 枚举的线程安全性以及序列化问题
 
 - 反编译一个枚举类型，java会帮我们生成一个类(public final class)继承enum
+- 枚举变量都是public static final 类型，并且初始化都是放到了一个static块中
+- 在类被第一次使用的时候加载和初始化，而java类的加载和初始化是线程安全的。
 
 
 

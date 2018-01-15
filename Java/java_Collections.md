@@ -214,7 +214,7 @@ JumboEnumSet(C)
 RegularEnumSet(C)
 	EnumSet(AC)
 
-ConcurrentHashMap(C) 【存储使用数组，节点会分为普通节点Map.Entry, TreeNode（红黑树节点）】
+ConcurrentHashMap(C) 【存储使用数组，节点会分为普通节点Map.Entry, TreeNode（红黑树节点），】
 	AbstractMap(AC)
 	Serializable(I)
 	ConcurrentMap(I)
